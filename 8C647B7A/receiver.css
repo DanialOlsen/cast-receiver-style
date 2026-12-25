@@ -1,45 +1,25 @@
-/* KVF Styled Media Receiver skin
-   Asset files expected in the same directory as this CSS:
-   - KVF_live_logo_transparent.png
-   - feature graphic.png   (optional but recommended)
-   - watermark.png         (optional)
-*/
+/* KVF Live — Chromecast Styled Media Receiver */
 
-/* Idle / launch / general background */
 .background {
-  background-color: #141414;
-  background-image: linear-gradient(90deg,
-      #141414 0%,
-      #4e3813 18%,
-      #b8842a 50%,
-      #4e3813 82%,
-      #141414 100%);
+  background-color: #151f2f;
+  background-image: linear-gradient(
+    180deg,
+    #253346 0%,
+    #151f2f 50%,
+    #121c2a 100%
+  );
   background-repeat: no-repeat;
-  background-position: center center;
+  background-position: center;
   background-size: cover;
 }
 
-/* Launch logo and idle fallback logo */
 .logo {
   background-image: url("KVF_live_logo_transparent.png");
   background-repeat: no-repeat;
-  background-position: center center;
+  background-position: center;
   background-size: 36% auto;
 }
 
-/* Playback progress bar accent */
 .progressBar {
-  background-color: #1e90ff;
+  background-color: #f59e0b;
 }
-
-/* Idle splash screen
-   If present, this is shown in idle state instead of .logo */
-.splash {
-  background-image:
-    radial-gradient(circle at center, rgba(199, 140, 42, 0.88) 0%, rgba(20, 20, 20, 0.96) 72%),
-    url("feature graphic.png);
-  background-repeat: no-repeat, no-repeat;
-  background-position: center center, center center;
-  background-size: cover, contain;
-}
-
